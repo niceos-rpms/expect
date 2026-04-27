@@ -1,0 +1,331 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:expect:expect:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "tcl-devel"
+    ],
+    "Provides": [
+      "expectk = 5.45.4"
+    ],
+    "Requires": [
+      "expect = 5.45.4-1",
+      "tcl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/expect@5.45.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "14cc603601d1f2e660bd6967763647ce563f179dae355f0c302297382383d100",
+  "metadata_format": 2,
+  "package_dir": "expect",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/expect.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "expect5.45.4.tar.gz",
+        "gost12": "5243e877987b6545be8b7ebbd390ccdc9749f775c0ef1f0a489ceef397364852",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "expect5.45.4.tar.gz",
+        "remote_url": "https://prdownloads.sourceforge.net/expect/expect5.45.4.tar.gz",
+        "sha256": "49a7da83b0bdd9f46d04a04deec19c7767bb9a323e40c4781f89caf760b92c34",
+        "size": 632363,
+        "token": "https://prdownloads.sourceforge.net/expect/expect5.45.4.tar.gz",
+        "wanted": "expect5.45.4.tar.gz"
+      },
+      {
+        "dst_name": "expect-5.43.0-log_file.patch",
+        "gost12": "81d8a966302d520cba15946b6051964d90aa64557e64a2c684a4c995ea0266c4",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "expect-5.43.0-log_file.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.43.0-log_file.patch",
+        "sha256": "594bac752c474f609e28671498f2a1ce1e191790518c72aa6898dbdf3ecc207a",
+        "size": 563,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.43.0-log_file.patch",
+        "wanted": "expect-5.43.0-log_file.patch"
+      },
+      {
+        "dst_name": "expect-5.43.0-pkgpath.patch",
+        "gost12": "13e94c4b765b91da1b6e317bb5ff930e0833f0bae20a6660360883fece0d74a1",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "expect-5.43.0-pkgpath.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.43.0-pkgpath.patch",
+        "sha256": "2af0e3d88b9b0c12d4fe35d0382726b6f6a4015b6230c86956bdf6ec061d6513",
+        "size": 1654,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.43.0-pkgpath.patch",
+        "wanted": "expect-5.43.0-pkgpath.patch"
+      },
+      {
+        "dst_name": "expect-5.45-man-page.patch",
+        "gost12": "0becedf78272a9d89c505931cce71ed95afca6b0cea90884ba2f4721b5e0d2b9",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "expect-5.45-man-page.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-man-page.patch",
+        "sha256": "7a2cae7cdb445a087d18818738c74219257787fb22e3387cc773ad5b70b8a2e8",
+        "size": 1600,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-man-page.patch",
+        "wanted": "expect-5.45-man-page.patch"
+      },
+      {
+        "dst_name": "expect-5.45-match-gt-numchars-segfault.patch",
+        "gost12": "f044c99b4d0592fe7573ae5c176cdbfbff4052eba913a34eb035d47c041b1a1c",
+        "index": 3,
+        "kind": "Patch",
+        "pool_path": "expect-5.45-match-gt-numchars-segfault.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-match-gt-numchars-segfault.patch",
+        "sha256": "d8a4f458f5e057bcb8fc264619b7c684bf94d7cd473dbdda46d8160b3ded6615",
+        "size": 591,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-match-gt-numchars-segfault.patch",
+        "wanted": "expect-5.45-match-gt-numchars-segfault.patch"
+      },
+      {
+        "dst_name": "expect-5.45-re-memleak.patch",
+        "gost12": "140dfc76171844bb59f3fbbde9e9da8e7c4af1fc54b71b242965a2e98bb22a29",
+        "index": 4,
+        "kind": "Patch",
+        "pool_path": "expect-5.45-re-memleak.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-re-memleak.patch",
+        "sha256": "545d4026e56103a8130469af383eafd1bdf6b95120065d6327963506ee9af595",
+        "size": 514,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-re-memleak.patch",
+        "wanted": "expect-5.45-re-memleak.patch"
+      },
+      {
+        "dst_name": "expect-5.45-exp-log-buf-overflow.patch",
+        "gost12": "d66fdf39fc1472544705dc4181bed1933ad16526727af709b6259505d48e6055",
+        "index": 5,
+        "kind": "Patch",
+        "pool_path": "expect-5.45-exp-log-buf-overflow.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-exp-log-buf-overflow.patch",
+        "sha256": "6671b31bdd67f2e41c38abe3221c05e1b46e5aba32cb2879cd1df36af5997c97",
+        "size": 1479,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-exp-log-buf-overflow.patch",
+        "wanted": "expect-5.45-exp-log-buf-overflow.patch"
+      },
+      {
+        "dst_name": "expect-5.45-segfault-with-stubs.patch",
+        "gost12": "bd58e8195de903e874d542d82d780a5170005ec97bf18da44924cc6711390cbc",
+        "index": 6,
+        "kind": "Patch",
+        "pool_path": "expect-5.45-segfault-with-stubs.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-segfault-with-stubs.patch",
+        "sha256": "67d6bf2f99709630ca241db4bc32a9be4647df62c4105b754cd2bc76024ac262",
+        "size": 15984,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-segfault-with-stubs.patch",
+        "wanted": "expect-5.45-segfault-with-stubs.patch"
+      },
+      {
+        "dst_name": "expect-5.45-fd-leak.patch",
+        "gost12": "e15672fd612dd57aa0cf43c661f164dcc69528a6cdb8a9a81d334bf07eea4645",
+        "index": 7,
+        "kind": "Patch",
+        "pool_path": "expect-5.45-fd-leak.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-fd-leak.patch",
+        "sha256": "f09f7c3f2f3a4f123e549776a0ca7787a6a776f756d3775440b15f842faa6be2",
+        "size": 532,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-fd-leak.patch",
+        "wanted": "expect-5.45-fd-leak.patch"
+      },
+      {
+        "dst_name": "expect-5.45.4-unification-of-usage-and-man-page.patch",
+        "gost12": "dbfd1b1c32cf7a48d71397d7e21a1914ee514fd3d3e526ec1fd718d9d110c43d",
+        "index": 8,
+        "kind": "Patch",
+        "pool_path": "expect-5.45.4-unification-of-usage-and-man-page.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45.4-unification-of-usage-and-man-page.patch",
+        "sha256": "83d4b92bb39391339507731f25fb66288911bbc6e9d492dfd104b6d150e3c33b",
+        "size": 2354,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45.4-unification-of-usage-and-man-page.patch",
+        "wanted": "expect-5.45.4-unification-of-usage-and-man-page.patch"
+      },
+      {
+        "dst_name": "expect-5.45.4-covscan-fixes.patch",
+        "gost12": "142227acb9a6b91e1580dea8915e9ac44bb329a8ff495403685f6163e4535bbc",
+        "index": 9,
+        "kind": "Patch",
+        "pool_path": "expect-5.45.4-covscan-fixes.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45.4-covscan-fixes.patch",
+        "sha256": "60caefbec8190300e9e975bd5328281ab640ee7c74023956a79414c80b79d1d3",
+        "size": 3816,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45.4-covscan-fixes.patch",
+        "wanted": "expect-5.45.4-covscan-fixes.patch"
+      },
+      {
+        "dst_name": "expect-5.32.2-random.patch",
+        "gost12": "5801d0805c987eaaadd39cccd9ea48f11d18ad4f69ce9b8196bfd3783431d41a",
+        "index": 100,
+        "kind": "Patch",
+        "pool_path": "expect-5.32.2-random.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.32.2-random.patch",
+        "sha256": "b1f898970f9a005bdfe02c97bc831012e5b44d0ae2704c652e4eb9c1ad9054d5",
+        "size": 655,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.32.2-random.patch",
+        "wanted": "expect-5.32.2-random.patch"
+      },
+      {
+        "dst_name": "expect-5.45-mkpasswd-dash.patch",
+        "gost12": "9412f8e14ebca5eedf42bb0986d5185dd5884eb24431babaf4873eeea2b60f8b",
+        "index": 101,
+        "kind": "Patch",
+        "pool_path": "expect-5.45-mkpasswd-dash.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-mkpasswd-dash.patch",
+        "sha256": "eef3801e26b03eb9ceccc046d266948ee1843122cfd0f742840118e195710f17",
+        "size": 455,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-mkpasswd-dash.patch",
+        "wanted": "expect-5.45-mkpasswd-dash.patch"
+      },
+      {
+        "dst_name": "expect-5.45-check-telnet.patch",
+        "gost12": "097e0ebecdd982e222c4c8f35d5242ec596b48b568bb35b93ac4f2c3c1b0874f",
+        "index": 102,
+        "kind": "Patch",
+        "pool_path": "expect-5.45-check-telnet.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-check-telnet.patch",
+        "sha256": "3b6fd310d94a75362bdcc8645886c31da82b593dd794fb8148b0c76943490937",
+        "size": 1115,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-check-telnet.patch",
+        "wanted": "expect-5.45-check-telnet.patch"
+      },
+      {
+        "dst_name": "expect-5.45-passmass-su-full-path.patch",
+        "gost12": "3f1522a5ff3136fbfa0da9fde892159178292a6ede82462cfd048c6ff41f8607",
+        "index": 103,
+        "kind": "Patch",
+        "pool_path": "expect-5.45-passmass-su-full-path.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-passmass-su-full-path.patch",
+        "sha256": "9f662dc097adf52ddeafcb00e02d295b530a9f7f3db185e4f51e02a146bdbd48",
+        "size": 398,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-passmass-su-full-path.patch",
+        "wanted": "expect-5.45-passmass-su-full-path.patch"
+      },
+      {
+        "dst_name": "expect-5.45-mkpasswd-man.patch",
+        "gost12": "7a9eb8661188ad6d9ffaefa906efbb8359518b10f2008fa9542810d8d3caca66",
+        "index": 104,
+        "kind": "Patch",
+        "pool_path": "expect-5.45-mkpasswd-man.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-mkpasswd-man.patch",
+        "sha256": "ea236d51089eadc4eb396b4b97a2021335507d109cc36dd51761fbce8b9af161",
+        "size": 1350,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-mkpasswd-man.patch",
+        "wanted": "expect-5.45-mkpasswd-man.patch"
+      },
+      {
+        "dst_name": "expect-5.45-format-security.patch",
+        "gost12": "d17876fa576c5c4fc2dbe109c14d16bfbbe54ede36d82b23d9f9d035b34ecf59",
+        "index": 105,
+        "kind": "Patch",
+        "pool_path": "expect-5.45-format-security.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-format-security.patch",
+        "sha256": "b141e1a18186aaedb48ad503f34848413819f7a55789d86d04f14e8ae4cacc56",
+        "size": 348,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45-format-security.patch",
+        "wanted": "expect-5.45-format-security.patch"
+      },
+      {
+        "dst_name": "expect-configure-c99.patch",
+        "gost12": "2a862b270b6efdbb1e61bf79cc824ac5f5e3a0e5dceb9d03ca7639508de1f9d4",
+        "index": 106,
+        "kind": "Patch",
+        "pool_path": "expect-configure-c99.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-configure-c99.patch",
+        "sha256": "26532d2eca40f97d5461eda3705f04d5d636e759268fe8b7b39ce4d7245aa622",
+        "size": 4898,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-configure-c99.patch",
+        "wanted": "expect-configure-c99.patch"
+      },
+      {
+        "dst_name": "expect-c99.patch",
+        "gost12": "f0942950ea2b9f219fc44ca9620f6747eeca3ee9c4732daccd586c051a6a7012",
+        "index": 107,
+        "kind": "Patch",
+        "pool_path": "expect-c99.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-c99.patch",
+        "sha256": "5f218d18310052de3a05f1d795f7bb44fc9f058d26069a19e743194d35c49388",
+        "size": 862,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-c99.patch",
+        "wanted": "expect-c99.patch"
+      },
+      {
+        "dst_name": "expect-5.45.4-tclsh8.patch",
+        "gost12": "a678b1e011af3ba6f63172627bb8b3d0201097ba39f701d65cd4c2bec7b24e80",
+        "index": 108,
+        "kind": "Patch",
+        "pool_path": "expect-5.45.4-tclsh8.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45.4-tclsh8.patch",
+        "sha256": "415c36ccb5a2fed10bf6692ca10fd78044207be25b8684a593c817a748e718b4",
+        "size": 554,
+        "token": "https://src.fedoraproject.org/rpms/expect/raw/rawhide/f/expect-5.45.4-tclsh8.patch",
+        "wanted": "expect-5.45.4-tclsh8.patch"
+      }
+    ],
+    "patches_total": 19,
+    "sources_total": 1,
+    "total": 20
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "5.45.4-1",
+    "gost12": "3aa64e0dcc2331b36bc4508c8e29675782075ec0cd2d111206307dde3fb20c08",
+    "license": "NIST-PD",
+    "name_tag": "expect",
+    "preprocessed_sha256": "c8dea3ca0bcdc36fe8d3a3f45d130f3fb0dbc29017c64042d8e2b66c88ac3178",
+    "release": "1",
+    "sha256": "5962b054ebeabf86d4fcca1234a4e1ae11704a3cf9260b74bc1384b510913e98",
+    "summary": "An automation and testing tool using the Tcl scripting language",
+    "url": "https://sourceforge.net/projects/expect",
+    "version": "5.45.4"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "prdownloads.sourceforge.net",
+      "sourceforge.net",
+      "src.fedoraproject.org"
+    ]
+  }
+}
